@@ -1,0 +1,747 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #1e293b;
+}
+
+/* Header Section */
+header {
+    background-color: #1e293b;
+    color: white;
+    padding: 30px 50px;
+}
+
+/* Heading */
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Welcome Message */
+header p {
+    font-size: 16px;
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+/* Navigation Links */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+nav a:hover {
+    color: #38bdf8;
+}
+/* Dashboard Overview */
+
+.dashboard {
+    padding: 40px 50px;
+}
+
+.dashboard h2 {
+    font-size: 26px;
+    margin-bottom: 25px;
+    color: #1e293b;
+}
+
+.stats-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background-color: white;
+    padding: 25px;
+    flex: 1;
+    min-width: 200px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-card h3 {
+    font-size: 18px;
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.stat-card p {
+    font-size: 32px;
+    font-weight: bold;
+    color: #1e293b;
+}
+/* Task Manager */
+
+.task-section {
+    padding: 20px 50px 50px;
+}
+
+.task-section h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.task-input input {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.task-input input:focus {
+    border-color: #38bdf8;
+}
+
+.task-input button {
+    padding: 14px 22px;
+    background-color: #1e293b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.task-input button:hover {
+    background-color: #334155;
+}
+
+#taskList {
+    list-style: none;
+}
+
+#taskList li {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+.task-text {
+    flex: 1;
+}
+
+.task-text.completed {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+.delete-btn {
+    background-color: #ef4444;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+/* Study Schedule */
+
+.schedule-section {
+    padding: 20px 50px 50px;
+}
+
+.schedule-section h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.schedule-section table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.schedule-section th,
+.schedule-section td {
+    padding: 18px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.schedule-section th {
+    background-color: #1e293b;
+    color: white;
+}
+
+.schedule-section tr:hover {
+    background-color: #f1f5f9;
+}
+
+.schedule-section tr:last-child td {
+    border-bottom: none;
+}
+/* Focus Timer */
+
+.timer-section {
+    padding: 20px 50px 50px;
+}
+
+.timer-section h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.timer-card {
+    background-color: #1e293b;
+    color: white;
+    padding: 35px;
+    border-radius: 18px;
+    text-align: center;
+    max-width: 500px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.timer-card h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #cbd5e1;
+}
+
+#timer {
+    font-size: 60px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.timer-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.timer-buttons button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #38bdf8;
+    color: #1e293b;
+    transition: 0.3s;
+}
+
+.timer-buttons button:hover {
+    background-color: #7dd3fc;
+    transform: scale(1.05);
+}
+/* Progress Tracker */
+
+.progress-section {
+    padding: 20px 50px 50px;
+}
+
+.progress-section h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.progress-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 600px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.progress-card h3 {
+    margin-bottom: 15px;
+    color: #1e293b;
+}
+
+#progressText {
+    margin-bottom: 12px;
+    color: #64748b;
+    font-weight: bold;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 18px;
+    background-color: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progressFill {
+    width: 0%;
+    height: 100%;
+    background-color: #38bdf8;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+/* SIDEBAR */
+
+.sidebar {
+    width: 240px;
+    min-height: 100vh;
+    background: #0f172a;
+    color: white;
+    padding: 30px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+.sidebar h2 {
+    margin-bottom: 35px;
+    color: #38bdf8;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sidebar-nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar-nav a:hover {
+    background: #334155;
+    color: white;
+}
+
+#themeToggle {
+    margin-top: 35px;
+    padding: 12px;
+    width: 100%;
+    background: #38bdf8;
+    color: #0f172a;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* MAIN CONTENT SHIFT */
+
+header,
+.dashboard,
+.task-section,
+.schedule-section,
+.timer-section,
+.progress-section {
+    margin-left: 240px;
+}
+
+/* DARK MODE */
+
+body.dark-mode {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+body.dark-mode .dashboard h2,
+body.dark-mode .task-section h2,
+body.dark-mode .schedule-section h2,
+body.dark-mode .timer-section h2,
+body.dark-mode .progress-section h2 {
+    color: white;
+}
+
+body.dark-mode .stat-card,
+body.dark-mode .progress-card,
+body.dark-mode #taskList li,
+body.dark-mode .schedule-section table {
+    background: #1e293b;
+    color: white;
+}
+
+body.dark-mode .stat-card h3,
+body.dark-mode .progress-card h3 {
+    color: #cbd5e1;
+}
+
+body.dark-mode .stat-card p {
+    color: white;
+}
+
+body.dark-mode .schedule-section td {
+    color: white;
+    border-color: #334155;
+}
+
+body.dark-mode .schedule-section tr:hover {
+    background: #334155;
+}
+
+body.dark-mode .task-input input {
+    background: #1e293b;
+    color: white;
+    border-color: #475569;
+}
+
+body.dark-mode .task-text {
+    color: white;
+}
+
+body.dark-mode .task-text.completed {
+    color: #94a3b8;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+    }
+
+    .sidebar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    header,
+    .dashboard,
+    .task-section,
+    .schedule-section,
+    .timer-section,
+    .progress-section {
+        margin-left: 0;
+        padding: 25px 20px;
+    }
+
+    .stats-container {
+        flex-direction: column;
+    }
+
+    .task-input {
+        flex-direction: column;
+    }
+
+    .schedule-section table {
+        font-size: 14px;
+    }
+
+    .schedule-section th,
+    .schedule-section td {
+        padding: 10px;
+    }
+
+    .timer-card {
+        width: 100%;
+    }
+}
+/* SIDEBAR LINK ANIMATION */
+
+.sidebar-nav a {
+    display: block;
+    transition: all 0.3s ease;
+}
+
+.sidebar-nav a:hover {
+    transform: translateX(8px);
+    background: #334155;
+    color: white;
+}
+
+/* SIDEBAR HEADING */
+
+.sidebar h2 {
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+/* BUTTON EFFECT */
+
+#themeToggle:hover {
+    background: #7dd3fc;
+    transform: scale(1.03);
+}
+
+#themeToggle {
+    transition: 0.3s ease;
+}
+/* DASHBOARD CARD DESIGN */
+
+.stats-container {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    flex: 1;
+    min-width: 180px;
+    padding: 25px;
+    border-radius: 16px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.card-icon {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.stat-card h3 {
+    font-size: 16px;
+    color: #64748b;
+}
+
+.stat-card p {
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #0f172a;
+}
+
+/* DARK MODE CARDS */
+
+body.dark-mode .stat-card {
+    background: #1e293b;
+}
+
+body.dark-mode .stat-card h3 {
+    color: #cbd5e1;
+}
+
+body.dark-mode .stat-card p {
+    color: white;
+}
+/* STUDY SCHEDULE IMPROVEMENT */
+
+.schedule-section table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.schedule-section th {
+    background: #0f172a;
+    color: white;
+    padding: 16px;
+    text-align: left;
+}
+
+.schedule-section td {
+    padding: 16px;
+    border-bottom: 1px solid #e2e8f0;
+    transition: 0.3s;
+}
+
+.schedule-section tr:hover td {
+    background: #e0f2fe;
+    transition: 0.3s;
+}
+
+body.dark-mode .schedule-section tr:hover td {
+    background: #334155;
+}
+
+.schedule-section tr:last-child td {
+    border-bottom: none;
+}
+/* FOCUS TIMER DESIGN */
+
+.timer-section {
+    text-align: center;
+}
+
+.timer-card {
+    max-width: 450px;
+    margin: 25px auto;
+    padding: 35px 25px;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.2);
+}
+
+.timer-card h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+#timer {
+    font-size: 60px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin: 25px 0;
+}
+
+.timer-card button {
+    padding: 12px 22px;
+    margin: 8px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.timer-card button:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
+
+.timer-card button:first-of-type {
+    background: #38bdf8;
+    color: #0f172a;
+}
+
+.timer-card button:nth-of-type(2) {
+    background: #facc15;
+    color: #0f172a;
+}
+
+.timer-card button:nth-of-type(3) {
+    background: #f87171;
+    color: #0f172a;
+}
+/* PROGRESS TRACKER UPGRADE */
+
+.progress-card {
+    max-width: 700px;
+    margin: 25px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.progress-card:hover {
+    transform: translateY(-4px);
+}
+
+.progress-card h3 {
+    margin-bottom: 20px;
+    color: #0f172a;
+}
+
+#progressText {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    color: #0f172a;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 18px;
+    background: #e2e8f0;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+#progressFill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #38bdf8, #2563eb);
+    border-radius: 50px;
+    transition: width 0.5s ease;
+}
+
+/* DARK MODE */
+
+body.dark-mode .progress-card {
+    background: #1e293b;
+}
+
+body.dark-mode .progress-card h3,
+body.dark-mode #progressText {
+    color: white;
+}
+
+body.dark-mode .progress-bar {
+    background: #334155;
+}
+/* TASK PRIORITY */
+
+#taskPriority {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    cursor: pointer;
+}
+
+.priority-badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.priority-badge.high {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.priority-badge.medium {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.priority-badge.low {
+    background: #dcfce7;
+    color: #166534;
+}
+
+/* DARK MODE PRIORITY */
+
+body.dark-mode #taskPriority {
+    background: #1e293b;
+    color: white;
+    border-color: #475569;
+}
